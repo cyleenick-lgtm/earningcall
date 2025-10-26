@@ -1,0 +1,5 @@
+{
+  "name": "AI Earnings Call Summarizer",
+  "description": "Upload a corporate earnings conference call transcript, and this AI-powered tool will automatically generate a structured summary, highlighting key metrics, segment performance, and the main Q&A points.",
+  "requestFramePermissions": []
+}
